@@ -41,6 +41,8 @@ before committing make sure to configure user details
  git config --global user.email "you@example.com"
   git config --global user.name "Your Name"
 
+it will ask to authenticate on browser with github. go to browser and authenticate
+
 below command to commit code
  git commit -m"day 1 learning"
 
