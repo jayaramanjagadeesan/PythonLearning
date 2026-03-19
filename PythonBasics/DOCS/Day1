@@ -1,0 +1,30 @@
+## You can execute python code in the terminal
+
+### First enter "python" in command prompt and hit enter
+### you will see a python version followed by >>>
+
+
+Python 3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> print('hello folks')
+
+Now you are ready to execute python code on terminal/command prompt itself
+
+If it is single line of code you can execute it in command prompt 
+
+what if you have multiple lines of code say more than 10 lines of code?
+then command line is not the option as it will be difficult to debug multiple lines in command prompt
+
+in this case we can switch to file
+
+day1.txt or day1.py
+
+the files can be executed using the python command followed by the "file name"
+
+C:\2026\Python\PythonLearning\PythonBasics>python day1.py
+day 1 with python in.py file
+
+C:\2026\Python\PythonLearning\PythonBasics>python day1.txt
+day 1 with python in.txt file
+
+
