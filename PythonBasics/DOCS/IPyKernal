@@ -1,0 +1,19 @@
+An IPython kernel (IPyKernel) is the backend engine that executes Python code in interactive environments like Jupyter Notebook, JupyterLab, or VS Code.
+
+🧠 What it does
+
+The IPython kernel:
+
+Runs your Python code
+
+Maintains variables/state between cells
+
+Sends outputs (text, plots, errors) back to the interface
+
+Supports rich media (graphs, HTML, etc.)
+
+⚙️ Install IPython kernel
+
+If you don’t have it installed:
+
+pip install ipykernel

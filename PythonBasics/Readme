@@ -1,0 +1,9 @@
+### To Check Python version ###
+Python --Version
+Python3 --Version
+
+#########################################################################################################################
+While installing Python make sure to select the checkbox - "Add Python.exe to PATH installing Python"
+After installing Python reopen command prompt or terminal
+#########################################################################################################################
+
